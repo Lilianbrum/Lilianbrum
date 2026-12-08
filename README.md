@@ -4,7 +4,7 @@
 
 ## Sobre mim
 
-Sou pesquisadora com interesse em **gestão da informação**, **engenharia do conhecimento** e **automação de processos**. Tenho especial interesse em ferramentas que apoiam a revisão sistemática da literatura.
+Sou pesquisadora com interesse em **gestão da informação**, **engenharia do conhecimento** e **automação de processos**. Sou doutoranda em Computação pela UFMG e Graduanda em Computação pelo IFMG. Bibliotecária com Mestrado em Gestão e Organização do Conhecimento. 
 
 ## Projetos em destaque
 
